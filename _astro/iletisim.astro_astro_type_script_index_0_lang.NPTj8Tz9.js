@@ -1,0 +1,1 @@
+import{a as e}from"./engine.BehPGX4O.js";e(()=>{let e=document.querySelector(`[data-model-select]`),t=new URLSearchParams(location.search).get(`model`);e&&t&&(e.value=t)});

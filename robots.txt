@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.sanmak.com.tr/sitemap-index.xml
